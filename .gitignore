@@ -1,0 +1,16 @@
+#ESP IDF build output
+build/
+
+# compoenents
+managed_components
+
+# Local projects config
+sdkconfig
+sdkconfig.old
+
+# Generated compilation database
+compile_commands.json
+
+# NeoVim temporary
+*.swp
+*.swo
