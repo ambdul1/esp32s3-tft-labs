@@ -1,0 +1,5 @@
+"-specs=/home/anziz/Projects/esp32s3-tft-lab/build/bootloader/specs/picolibc.specs"
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero

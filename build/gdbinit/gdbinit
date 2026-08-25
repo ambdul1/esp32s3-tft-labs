@@ -1,0 +1,2 @@
+source /home/anziz/Projects/esp32s3-tft-lab/build/gdbinit/symbols
+source /home/anziz/Projects/esp32s3-tft-lab/build/gdbinit/connect
