@@ -5,8 +5,13 @@ idf_component_register(
     INCLUDE_DIRS
         "include"
 
-    PRIV_REQUIRES
+    REQUIRES
         esp_lcd
+        esp_driver_gpio
+
+    PRIV_REQUIRES
         esp_lcd_st7796
+        esp_driver_spi
+        heap
         log
 )
